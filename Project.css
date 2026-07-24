@@ -1,0 +1,306 @@
+body {
+   background-image:url(https://wallpaperaccess.com/full/7518857.jpg);
+   background-color: black;
+    color: white;
+    font-family: Arial;
+}
+
+header {
+    background-color: purple;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #2b003d;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.container {
+    display: flex;
+    margin: 20px;
+}
+
+.left, .right {
+    width: 20%;
+    background-color: #1a001f;
+    padding: 10px;
+}
+
+main {
+    width: 60%;
+    padding: 20px;
+}
+
+footer {
+    background-color: purple;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+}
+
+header {
+    background-color: purple;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #2b003d;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+.gallery {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 180px;
+    height: 120px;
+    border: 2px solid purple;
+}
+
+footer {
+    background-color: purple;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+}
+
+header {
+    background-color: purple;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #2b003d;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+footer {
+    background-color: purple;
+    text-align: center;
+    padding: 10px;
+}
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+}
+
+header {
+    background-color: purple;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #2b003d;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+.faq-box {
+    background-color: #1a001f;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-left: 4px solid purple;
+}
+
+footer {
+    background-color: purple;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+}
+
+header {
+    background-color: purple;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #2b003d;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+form {
+    background-color: #1a001f;
+    padding: 20px;
+    width: 300px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    margin-top: 5px;
+    padding: 8px;
+    border: none;
+}
+
+button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background-color: purple;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5a00a0;
+}
+
+footer {
+    background-color: purple;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+}
+
+header {
+    background-color: purple;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #2b003d;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+form {
+    background-color: #1a001f;
+    padding: 25px;
+    width: 280px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: none;
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: purple;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5a00a0;
+}
+
+footer {
+    background-color: purple;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
